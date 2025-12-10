@@ -1,0 +1,22 @@
+<header class="app-navbar">
+  <nav class="nav-inner container">
+    <a class="brand" routerLink="/">
+      <span class="brand-mark">✓</span>
+      <span class="brand-text">
+        <span class="brand-title">TaskBuddy</span>
+        <span class="brand-tagline">Make tasks a little more fun</span>
+      </span>
+    </a>
+
+    <div class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/tasks" routerLinkActive="active">Tasks</a>
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+      <a routerLink="/register" routerLinkActive="active" class="pill">Sign up</a>
+    </div>
+  </nav>
+</header>
+
+<main class="app-main">
+  <router-outlet></router-outlet>
+</main>
